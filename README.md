@@ -1,8 +1,18 @@
 # cdescan
 
+[![Release](https://img.shields.io/github/v/release/brokendata/cdescan)](https://github.com/brokendata/cdescan/releases/latest)
+[![Python requirement](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#installation)
+[![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS-64748b)](#installation)
+
 🔎 Check which services are reachable across network segments for PCI segmentation
 validation and large-network assessments. cdescan combines Masscan or RustScan
 discovery with focused Nmap confirmation, readable HTML reports, and XML/CSV evidence.
+
+## Installation
+
+Requires Python 3.10+ on Linux or macOS and the external scanning tools below.
+After cloning, `pipx install .` installs the `cdescan` command and its report
+stylesheet together. Direct `python3 cdescan.py` usage remains available.
 
 ## 🚀 Quick start
 
@@ -107,6 +117,7 @@ structured evidence, a choice of discovery tools, and resumable runs.
 
 | Version | What changed |
 | --- | --- |
+| [**2.3.0**](https://github.com/brokendata/cdescan/releases/tag/v2.3.0) | Install with pipx, bundled report stylesheet, and clearer setup guidance. |
 | **1.3 · Bash** | Original Masscan → Nmap → HTML reporting workflow. |
 | [**2.0.0**](https://github.com/brokendata/cdescan/releases/tag/v2.0.0) | Python rewrite, host-specific batching, Haxxnet reports, and XML/CSV evidence. |
 | [**2.1.0**](https://github.com/brokendata/cdescan/releases/tag/v2.1.0) | Selectable RustScan TCP/UDP discovery and backend-specific tuning. |
@@ -114,15 +125,10 @@ structured evidence, a choice of discovery tools, and resumable runs.
 
 See [CHANGELOG.md](CHANGELOG.md) for full release notes.
 
-## 🧪 Tests and credits
+## Contributing and credits
 
-```sh
-python3 -m unittest discover -s tests -v
-```
-
-The 35-test suite covers discovery, reporting, and resume behavior using
-simulated scanners and real XSLT processing. Live scanning and native Masscan
-resume remain unverified in the development environment.
+See [development and validation](docs/development.md) for tests, packaging,
+and current validation limits.
 
 HTML reports use the bundled [Haxxnet nmap-bootstrap-xsl](https://github.com/Haxxnet/nmap-bootstrap-xsl).
 Its upstream notices, including the military/secret-service usage restriction,

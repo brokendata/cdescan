@@ -24,7 +24,10 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from xml.sax.saxutils import quoteattr
 
-VERSION = "2.2.0"
+if __package__:
+    from ._version import __version__ as VERSION
+else:
+    from _version import __version__ as VERSION
 STYLESHEET_URL = "https://raw.githubusercontent.com/Haxxnet/nmap-bootstrap-xsl/main/nmap-bootstrap.xsl"
 
 

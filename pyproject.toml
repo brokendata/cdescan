@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdescan"
+dynamic = ["version"]
+description = "Check reachable services across network segments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cdescan = "cdescan.cdescan:main"
+
+[project.urls]
+Repository = "https://github.com/brokendata/cdescan"
+Issues = "https://github.com/brokendata/cdescan/issues"
+Changelog = "https://github.com/brokendata/cdescan/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["cdescan"]
+package-dir = {"cdescan" = "."}
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "cdescan._version.__version__"}
+
+[tool.setuptools.package-data]
+cdescan = ["nmap-bootstrap.xsl"]
+
+[project.optional-dependencies]
+dev = ["build"]

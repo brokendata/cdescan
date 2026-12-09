@@ -6,3 +6,11 @@ results/
 paused.conf
 targets.txt
 excluded.txt
+
+# Python package builds
+/build/
+/*.egg-info/
+
+/build/
+/dist/
+/*.egg-info/

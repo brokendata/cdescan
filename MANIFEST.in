@@ -1,0 +1,15 @@
+prune *
+include pyproject.toml
+include MANIFEST.in
+include __init__.py
+include _version.py
+include cdescan.py
+include nmap-bootstrap.xsl
+include README.md
+include CHANGELOG.md
+include .gitignore
+include AGENTS.md
+include docs/development.md
+include tests/test_cdescan.py
+include tests/test_resume.py
+global-exclude *.py[cod]

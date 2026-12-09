@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.0
+
+- Install the `cdescan` command with its bundled report stylesheet.
+- Clearer platform requirements and quick-start guidance.
+
+
 ## 2.2.0
 
 - Add `--resume RUN_DIR` for runs created by cdescan 2.2+ with saved scope,
