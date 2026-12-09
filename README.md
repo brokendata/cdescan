@@ -118,10 +118,10 @@ structured evidence, a choice of discovery tools, and resumable runs.
 | Version | What changed |
 | --- | --- |
 | [**2.3.0**](https://github.com/brokendata/cdescan/releases/tag/v2.3.0) | Install with pipx, bundled report stylesheet, and clearer setup guidance. |
-| **1.3 · Bash** | Original Masscan → Nmap → HTML reporting workflow. |
-| [**2.0.0**](https://github.com/brokendata/cdescan/releases/tag/v2.0.0) | Python rewrite, host-specific batching, Haxxnet reports, and XML/CSV evidence. |
-| [**2.1.0**](https://github.com/brokendata/cdescan/releases/tag/v2.1.0) | Selectable RustScan TCP/UDP discovery and backend-specific tuning. |
 | [**2.2.0**](https://github.com/brokendata/cdescan/releases/tag/v2.2.0) | Resume with speed changes, completed-job reuse, graceful stopping, and evidence checks. |
+| [**2.1.0**](https://github.com/brokendata/cdescan/releases/tag/v2.1.0) | Selectable RustScan TCP/UDP discovery and backend-specific tuning. |
+| [**2.0.0**](https://github.com/brokendata/cdescan/releases/tag/v2.0.0) | Python rewrite, host-specific batching, Haxxnet reports, and XML/CSV evidence. |
+| **1.3 · Bash** | Original Masscan → Nmap → HTML reporting workflow. |
 
 See [CHANGELOG.md](CHANGELOG.md) for full release notes.
 
